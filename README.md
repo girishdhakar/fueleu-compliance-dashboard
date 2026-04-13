@@ -60,7 +60,7 @@ infrastructure/server/ # Server setup
 ### 1. Clone Repository
 
 ```bash
-git clone <repo-url>
+git clone https://github.com/girishdhakar/fueleu-compliance-dashboard
 cd project-folder
 ```
 
